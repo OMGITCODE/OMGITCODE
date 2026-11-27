@@ -12,8 +12,6 @@
   <a href="https://gifdb.com/gif/man-standing-before-giant-fist-saying-00-9jtqo4pqsrxv2a8v.html">
     <img src="assets/one-punch-man-00.gif" width="440" alt="One Punch Man scene of a lone figure facing a giant incoming fist." />
   </a>
-  <br />
-  <sub>Animation via <a href="https://gifdb.com/gif/man-standing-before-giant-fist-saying-00-9jtqo4pqsrxv2a8v.html">GIFDB</a></sub>
 </p>
 
 ## About me
