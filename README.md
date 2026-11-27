@@ -55,9 +55,15 @@ Currently exploring **LLM applications**, Retrieval-Augmented Generation (RAG), 
 
 - **[ET Intelligence](https://github.com/OMGITCODE/ET-Gen-AI-Hackathon) · AI-native business news.** I helped tailor news briefings for investors and founders. Our team used local LLMs and ChromaDB for semantic search and built a Story Arc Tracker so readers could follow a developing story.
 - **[Talk to Data](https://github.com/OMGITCODE/NatWest-Code-for-Purpose--Bytebankers) · Conversational analytics.** I worked on the multi-agent workflow and contributed our final presentation. Banking staff can ask a question in plain English. The system routes it, generates SQL, retries failed queries and charts the answer.
-- **[arXiv Topic Discovery](https://github.com/yash-rai-93/arXiv-Topic-Discovery) · Research paper analysis.** I worked on a five-person team that compared LDA and NMF across roughly 100,000 abstracts. We mapped the clusters to see which research topics grouped together.
 
-[More team contributions on my portfolio ↗](https://om-gupta-bit-mesra.vercel.app/#contributions)
+### Team contributions
+
+- **[Jharia Fire Watch](https://devpost.com/software/jharia-fire-watch)** — For the OpenCV AI Competition, our team used Landsat thermal imagery to track underground coal fires in Jharia and flag roads that might be at risk over the next 48 days.
+- **[Automated Coal Conveyor Material Detection](https://github.com/Aditya-Karn234/Automated-Coal-Conveyor-Material-Detection)** — We compared two YOLO11 models on coal conveyor footage and tested how adding examples with copy-paste augmentation affected detection.
+- **[Gridlock 2.0 — Sugama Transit](https://github.com/vipulvinit/gridlock-2.0-prototype)** — We built a Bengaluru traffic simulator where planners can place an event on a map and compare how road diversions and crowd routes affect delays.
+- **[arXiv Topic Discovery](https://github.com/yash-rai-93/arXiv-Topic-Discovery)** — I worked on a five-person team that compared two topic models, LDA and NMF, and mapped recurring themes across roughly 100,000 research abstracts.
+
+[View these projects on my portfolio ↗](https://om-gupta-bit-mesra.vercel.app/#contributions)
 
 ## Achievements & Recognition
 
